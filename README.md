@@ -156,7 +156,7 @@ Reported accuracy values are based on project experiments and may vary with the 
 
 This project is associated with the following research paper:
 
-[Read the Research Paper](https://drive.google.com/file/d/1XpfLapwE3EMod1H7S3rmuE991q-UMRRr/view?usp=sharing)
+[Read the Research Paper](https://docs.google.com/document/d/1LLszbq2Fr_IoZd44IxGQ6L1JwBfHOiRQhuYqrFycYFU/edit?usp=sharing)
 
 ##  Contributions
 
